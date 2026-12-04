@@ -117,52 +117,6 @@
       <Format>CSV</Format>
       <Acknowledgement>Please acknowledge the Data Providers and CSA when using these data</Acknowledgement>
     </AccessInformation>
-    <AccessInformation>
-      <RepositoryID>spase://SMWG/Repository/NASA/GSFC/SPDF/CDAWeb</RepositoryID>
-      <Availability>Online</Availability>
-      <AccessRights>Open</AccessRights>
-      <RightsList>
-        <Rights>
-          <SchemeURI>https://spdx.org/licenses/</SchemeURI>
-          <RightsIdentifierScheme>SPDX</RightsIdentifierScheme>
-          <RightsIdentifier>CC0-1.0</RightsIdentifier>
-          <RightsURI>https://spdx.org/licenses/CC0-1.0.html</RightsURI>
-          <RightsName>Creative Commons Zero v1.0 Universal</RightsName>
-          <Note>CC0 1.0 Universal is the Creative Commons license applicable to all publicly available NASA Heliophysics data products</Note>
-        </Rights>
-      </RightsList>
-      <AccessURL>
-        <Name>CDAWeb</Name>
-        <URL>https://cdaweb.gsfc.nasa.gov/cgi-bin/eval2.cgi?dataset=C1_CP_CIS-CODIF_RPA_H1_PEF&amp;index=sp_phys</URL>
-        <ProductKey>C1_CP_CIS-CODIF_RPA_H1_PEF</ProductKey>
-      </AccessURL>
-      <Format>CDF</Format>
-      <Acknowledgement>Please acknowledge the Data Providers and CDAWeb when using these data.</Acknowledgement>
-    </AccessInformation>
-    <AccessInformation>
-      <RepositoryID>spase://SMWG/Repository/GSFC/SPDF</RepositoryID>
-      <Availability>Online</Availability>
-      <AccessRights>Open</AccessRights>
-      <RightsList>
-        <Rights>
-          <SchemeURI>https://spdx.org/licenses/</SchemeURI>
-          <RightsIdentifierScheme>SPDX</RightsIdentifierScheme>
-          <RightsIdentifier>CC0-1.0</RightsIdentifier>
-          <RightsURI>https://spdx.org/licenses/CC0-1.0.html</RightsURI>
-          <RightsName>Creative Commons Zero v1.0 Universal</RightsName>
-          <Note>CC0 1.0 Universal is the Creative Commons license applicable to all publicly available NASA Heliophysics data products</Note>
-        </Rights>
-      </RightsList>
-      <AccessURL>
-        <Name>CDAWeb HAPI Server</Name>
-        <URL>https://cdaweb.gsfc.nasa.gov/hapi</URL>
-        <Style>HAPI</Style>
-        <ProductKey>C1_CP_CIS-CODIF_RPA_H1_PEF</ProductKey>
-        <Description>Web Service to this product using the HAPI interface</Description>
-      </AccessURL>
-      <Format>CSV</Format>
-      <Acknowledgement>Please acknowledge the Data Providers and CDAWeb when using these Data</Acknowledgement>
-    </AccessInformation>
     <ProcessingLevel>Calibrated</ProcessingLevel>
     <ProviderResourceName>H+ 3D distribution (RPA mode)</ProviderResourceName>
     <InstrumentID>spase://ESA-NASA/Instrument/Cluster/CIS</InstrumentID>
